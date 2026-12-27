@@ -2,9 +2,9 @@
 
 
 int main() {
-    char name[890000000000000] = "Alimohhamdy";
+    char name[84] = "Alimohhamdy";
     int age = 34;
-    char phone_number [4800000] = "efhgceyfnh47xyyxem3hjuhdgufcb//";
+    char phone_number [48] = "efhgceyfnh47xyyxem3hjuhdgufcb//";
 
     printf(" NAME : =><> %s",name);
     printf(" AGE : =><> %d",age);
@@ -19,9 +19,9 @@ int main() {
 
 
 int main() {
-    char name[890000000000000] = "salehnb54";
+    char name[84] = "salehnb54";
     int age = 34;
-    char phone_number [4800000] = "efhg5fffgrtgcvcthvrc4ctcv4rvcccb//";
+    char phone_number [48] = "efhg5fffgrtgcvcthvrc4ctcv4rvcccb//";
 
     printf(" NAME : =><> %s",name);
     printf(" AGE : =><> %d",age);
